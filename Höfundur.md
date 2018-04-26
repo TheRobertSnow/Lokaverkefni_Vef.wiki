@@ -1,0 +1,1 @@
+Ég er vinn einn við þetta verkefni og því sé ég um allt.
