@@ -7,3 +7,7 @@
 * [Flask-wtf](https://flask-wtf.readthedocs.io/en/stable/)
 * [SQLAlchemy](https://www.sqlalchemy.org/)
 * [Flask-Migrate](https://flask-migrate.readthedocs.io/en/latest/)
+
+Vegna þess að ég var með lítinn tíma til að klára síðuna gat ég ekki
+gert neinn sérstakan vef en allt virkar á síðunni. Síðan er með gagnagrunn
+fyrir usera, það er hægt að loga sig inn/út og búa til account. Þú getur líka gert account.
