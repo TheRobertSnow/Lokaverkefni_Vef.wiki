@@ -6,3 +6,4 @@
 * [Flask](http://flask.pocoo.org/)
 * [Flask-wtf](https://flask-wtf.readthedocs.io/en/stable/)
 * [SQLAlchemy](https://www.sqlalchemy.org/)
+* [Flask-Migrate](https://flask-migrate.readthedocs.io/en/latest/)
